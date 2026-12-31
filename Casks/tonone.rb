@@ -1,8 +1,8 @@
 cask "tonone" do
   arch arm: "aarch64"
 
-  version "0.3.33"
-  sha256 "31cc8c78c59e99ab05db2d45d7cb5280d5a23b945514222aa87bab28a40a9a5d"
+  version "0.3.34"
+  sha256 "9f8e86a97c40429a7712bc535fcdc166bf63803711e4d4f481d798a061f59c0f"
 
   url "https://dl.tonone.ai/app/v#{version}/Tonone_#{version}_#{arch}.dmg"
   name "Tonone"
